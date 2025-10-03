@@ -1,0 +1,14 @@
+{
+  "name": "ai-doctor-vercel",
+  "version": "1.0.0",
+  "description": "Hackathon project using Gemini and Vercel Serverless Functions",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.2.2",
+    "dotenv": "^17.0.0" 
+  }
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Doctor Vercel (Hackathon)</title>
+    <style>
+        body { font-family: sans-serif; margin: 20px; background-color: #f4f4f9; }
+        .container { max-width: 800px; margin: auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        textarea { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; }
+        button { background-color: #007bff; color: white; padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; }
+        #output { margin-top: 20px; padding: 15px; border: 1px solid #ddd; background-color: #e9ecef; white-space: pre-wrap; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>👨‍⚕ AI Symptom Checker</h1>
+        <p>Apne lakshan (symptoms) yahan daalein:</p>
+        
+        <textarea id="symptomInput" placeholder="Bukhar, sir-dard, khansi..." rows="6"></textarea>
+        
+        <button onclick="checkSymptoms()">🔍 Check Symptoms</button>
+
+        <div id="output">
+            <p>AI Analysis ka intezaar hai...</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
